@@ -1,0 +1,21 @@
+# Arquivos temporários e do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs locais e variáveis de ambiente
+*.log
+.env
+.env.local
+
+# Uploads de teste locais (mantenha as imagens oficiais da loja)
+assets/images/prod-*.jpg
+assets/images/prod-*.jpeg
+assets/images/prod-*.png
+assets/images/prod-*.webp
